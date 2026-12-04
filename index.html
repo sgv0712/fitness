@@ -40,7 +40,7 @@
   "description": "Персональный фитнес-коуч и нутрициолог. Индивидуальные программы тренировок и питания онлайн и очно в Москве.",
   "url": "https://smirnovcoach.ru",
   "email": "go@smirnovfit.ru",
-  "sameAs": ["https://t.me/GSMIRNOVFIT", "https://www.instagram.com/gsmirnovfit/"],
+  "sameAs": ["https://t.me/GSMIRNOVFIT", "https://www.instagram.com/german_smirnov_fit"],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Москва",
@@ -1852,7 +1852,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="services-tabs">
     <button class="tab-btn active" data-tab="individual">Услуги</button>
-    <button class="tab-btn" data-tab="packages">Пакеты</button>
+    <button class="tab-btn" data-tab="packages" style="display:none;">Пакеты</button>
   </div>
 
   <!-- Individual -->
@@ -1915,14 +1915,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <!-- Packages -->
-  <div class="tab-panel" id="tab-packages">
+  <div class="tab-panel" id="tab-packages" style="display:none;">
     <div class="packages-grid">
 
       <div class="package-card fade-up">
         <div class="package-badge">Оптимум</div>
         <div class="package-name">Занятия + питание</div>
         <div class="package-desc">Тренировки и питание в единой системе — лучший выбор для устойчивого старта.</div>
-        <div class="package-price-val">6 500 ₽</div>
+        <div class="package-price-val">2 999 ₽</div>
         <button class="pkg-toggle pkg-ind-toggle open" aria-expanded="true">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
@@ -1940,10 +1940,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-name">Занятия + питание + ведение</div>
         <div class="package-desc">Сопровождение 28 дней: еженедельные корректировки и ежедневная поддержка в мессенджере.</div>
         <div class="package-price-val" style="color:var(--white);">от 9 000 ₽</div>
-        <button class="pkg-toggle pkg-ind-toggle open" aria-expanded="true" style="color:rgba(255,255,255,0.8);">
+        <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false" style="color:rgba(255,255,255,0.4);">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
-        <ul class="package-includes pkg-ind-body" style="display:flex;">
+        <ul class="package-includes pkg-ind-body" style="display:none;">
           <li><span class="check">✓</span>Фитнес-тестирование</li>
           <li><span class="check">✓</span>Программа тренировок</li>
           <li><span class="check">✓</span>Расчёт КБЖУ</li>
@@ -1979,10 +1979,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-name">Занятия + питание + зал</div>
         <div class="package-desc">Личное присутствие на тренировке. Контроль техники и нагрузки вживую — по договорённости в Москве.</div>
         <div class="package-price-val">от 18 000 ₽</div>
-        <button class="pkg-toggle pkg-ind-toggle open" aria-expanded="true">
+        <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
-        <ul class="package-includes pkg-ind-body" style="display:flex;">
+        <ul class="package-includes pkg-ind-body" style="display:none;">
           <li><span class="check">✓</span>Фитнес-тестирование</li>
           <li><span class="check">✓</span>Программа тренировок</li>
           <li><span class="check">✓</span>Расчёт КБЖУ</li>
@@ -2398,3 +2398,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   const footer = document.querySelector('footer');
   const stickyCta = document.getElementById('stickyCta');
   if (footer && stickyCta) {
+    const footerObs = new IntersectionObserver(entries => {
+      stickyCta.style.opacity = entries[0].isIntersecting ? '0' : '1';
+      stickyCta.style.pointerEvents = entries[0].isIntersecting ? 'none' : 'auto';
+    });
+    footerObs.observe(footer);
+  }
+</script>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta" id="stickyCta">
+  <div style="display:flex;gap:1rem;justify-content:center;">
+    <a href="https://t.me/GSMIRNOVFIT" target="_blank" style="flex:1;justify-content:center;">✈ Telegram</a>
+    <a href="https://ig.me/m/german_smirnov_fit" target="_blank" style="flex:1;justify-content:center;opacity:0.7;">◎ Instagram</a>
+  </div>
+</div>
+
+</body>
+</html>
