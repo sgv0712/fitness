@@ -1852,7 +1852,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="services-tabs">
     <button class="tab-btn active" data-tab="individual">Услуги</button>
-    <button class="tab-btn" data-tab="packages" style="display:none;">Пакеты</button>
+    <button class="tab-btn" data-tab="packages">Пакеты</button>
   </div>
 
   <!-- Individual -->
@@ -1915,7 +1915,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <!-- Packages -->
-  <div class="tab-panel" id="tab-packages" style="display:none;">
+  <div class="tab-panel" id="tab-packages">
     <div class="packages-grid">
 
       <div class="package-card fade-up">
@@ -1943,7 +1943,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false" style="color:rgba(255,255,255,0.4);">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
-        <ul class="package-includes pkg-ind-body" style="display:none;">
+        <ul class="package-includes pkg-ind-body" style="display:flex;">
           <li><span class="check">✓</span>Фитнес-тестирование</li>
           <li><span class="check">✓</span>Программа тренировок</li>
           <li><span class="check">✓</span>Расчёт КБЖУ</li>
@@ -2398,21 +2398,3 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   const footer = document.querySelector('footer');
   const stickyCta = document.getElementById('stickyCta');
   if (footer && stickyCta) {
-    const footerObs = new IntersectionObserver(entries => {
-      stickyCta.style.opacity = entries[0].isIntersecting ? '0' : '1';
-      stickyCta.style.pointerEvents = entries[0].isIntersecting ? 'none' : 'auto';
-    });
-    footerObs.observe(footer);
-  }
-</script>
-
-<!-- STICKY MOBILE CTA -->
-<div class="sticky-cta" id="stickyCta">
-  <div style="display:flex;gap:1rem;justify-content:center;">
-    <a href="https://t.me/GSMIRNOVFIT" target="_blank" style="flex:1;justify-content:center;">✈ Telegram</a>
-    <a href="https://ig.me/m/german_smirnov_fit" target="_blank" style="flex:1;justify-content:center;opacity:0.7;">◎ Instagram</a>
-  </div>
-</div>
-
-</body>
-</html>
