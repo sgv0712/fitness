@@ -338,9 +338,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero-slogan { color: var(--ink); border-left-color: var(--ink); font-size: 1rem; margin-bottom: 1.4rem; }
     .hero-btns {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
       align-items: stretch;
-      gap: 0.75rem;
+      flex-wrap: nowrap;
+      gap: 0.55rem;
       width: 100%;
       max-width: 100%;
       min-width: 0;
@@ -348,13 +349,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .btn-primary, .btn-outline {
       box-sizing: border-box;
       display: flex;
-      width: 100%;
-      max-width: 100%;
+      flex: 1 1 0;
+      width: 0;
+      max-width: 50%;
       min-width: 0;
-      flex: 0 1 auto;
-      padding: 0.95rem 1rem;
-      font-size: 0.68rem;
-      line-height: 1.4;
+      padding: 0.85rem 0.4rem;
+      font-size: 0.58rem;
+      letter-spacing: 0.055em;
+      line-height: 1.35;
       text-align: center;
       justify-content: center;
       white-space: normal;
