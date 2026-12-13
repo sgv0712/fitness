@@ -355,21 +355,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero-btns {
       display: flex;
       flex-direction: row;
-      align-items: stretch;
-      flex-wrap: nowrap;
+      align-items: flex-start;
+      flex-wrap: wrap;
       gap: 0.55rem;
-      width: 100%;
+      width: auto;
       max-width: 100%;
       min-width: 0;
     }
     .btn-primary, .btn-outline {
       box-sizing: border-box;
-      display: flex;
-      flex: 1 1 0;
-      width: 0;
-      max-width: 50%;
+      display: inline-flex;
+      flex: 0 0 auto;
+      width: fit-content;
+      max-width: 100%;
       min-width: 0;
-      padding: 0.85rem 0.4rem;
+      padding: 0.85rem 1rem;
       font-size: 0.58rem;
       letter-spacing: 0.055em;
       line-height: 1.35;
@@ -378,6 +378,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       white-space: normal;
       overflow-wrap: anywhere;
     }
+    .btn-primary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid rgba(30,30,30,0.45);
+    }
+    .btn-primary .btn-icon { display: none; }
     .btn-outline { border-color: var(--ink); color: var(--ink); background: rgba(247,245,242,0.6); }
   }
 
