@@ -872,11 +872,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   #diff .section-label::before { background: rgba(255,255,255,0.25); }
   #diff .diff-header {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
-    align-items: end;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: start;
     margin-bottom: 2rem;
   }
+  #diff .diff-header h2 { margin: 0; }
+  #diff .diff-header p { max-width: 600px; }
   #diff .diff-header h2 {
     font-family: var(--serif);
     font-size: clamp(2rem, 3.5vw, 3rem);
