@@ -115,18 +115,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* ── NAV ── */
   nav {
     position: fixed;
-    top: 0; left: 0; right: 0;
+    top: 0; left: 50%; right: auto;
+    transform: translateX(-50%);
+    width: min(92%, 1440px);
+    box-sizing: border-box;
     z-index: 100;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1.25rem 4vw;
-    background: rgba(247,245,242,0.92);
-    backdrop-filter: blur(12px);
+    padding: 1.25rem 0;
+    background: transparent;
+    backdrop-filter: none;
     border-bottom: 1px solid transparent;
     transition: border-color 0.3s;
   }
-  nav.scrolled { border-bottom-color: var(--border); }
+  nav.scrolled { border-bottom-color: transparent; }
   .nav-logo {
     font-family: var(--serif);
     font-weight: 600;
@@ -1071,19 +1074,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   #cta p { font-size: 0.9rem; color: rgba(255,255,255,0.5); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 3rem; }
   .cta-buttons {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
-    width: min(100%, 760px);
+    width: min(100%, 900px);
     margin: 0 auto;
   }
-  .cta-buttons .cta-booking {
-    grid-column: 1 / -1;
+  .cta-buttons > a {
     width: 100%;
+    min-height: 3.25rem;
+    box-sizing: border-box;
     justify-content: center;
-  }
-  .cta-buttons > a:not(.cta-booking) {
-    width: 100%;
-    justify-content: center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: #fff;
   }
   .btn-light {
     display: inline-flex;
@@ -2326,13 +2329,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fade-up delay-1">Выбери удобное время для бесплатной онлайн-консультации. Познакомимся и обсудим твои цели.</p>
     <p class="fade-up delay-2" style="font-size:0.8rem;color:rgba(255,255,255,0.3);margin-top:0.5rem;letter-spacing:0.05em;">Без оверкоучинга. Без лишнего давления. Только система.</p>
     <div class="cta-buttons fade-up delay-2">
-      <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="btn-light cta-booking">
-        ↗ Записаться на бесплатную консультацию
+      <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="btn-light">
+        Записаться на бесплатную консультацию
       </a>
-      <a href="https://t.me/GSMIRNOVFIT" target="_blank" rel="noopener noreferrer" class="btn-light" style="background:transparent;border:1px solid rgba(255,255,255,0.35);color:#fff;">
+      <a href="https://t.me/GSMIRNOVFIT" target="_blank" rel="noopener noreferrer" class="btn-light">
         Telegram
       </a>
-      <a href="https://ig.me/m/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="btn-light" style="background:transparent;border:1px solid rgba(255,255,255,0.35);color:#fff;">
+      <a href="https://ig.me/m/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="btn-light">
         Instagram
       </a>
     </div>
