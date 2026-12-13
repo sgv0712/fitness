@@ -114,7 +114,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   /* ── NAV ── */
   nav {
-    position: fixed;
+    position: absolute;
     top: 0; left: 50%; right: auto;
     transform: translateX(-50%);
     width: min(92%, 1440px);
@@ -664,9 +664,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
+    white-space: nowrap;
+    justify-self: start;
+    max-width: 100%;
     font-size: 0.75rem;
     font-weight: 500;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--ink);
     text-decoration: none;
@@ -1863,7 +1866,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><a href="#faq">FAQ</a></li>
     <li><a href="#cta">Запись</a></li>
   </ul>
-  <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="nav-cta">Записаться на бесплатную консультацию</a>
 </nav>
 
 <main>
