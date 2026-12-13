@@ -737,6 +737,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .package-card.featured {
     background: var(--ink);
     color: var(--white);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .package-card.featured .service-cta {
+    position: relative;
+    display: inline-flex;
+    align-self: flex-start;
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%;
+    margin-top: 1rem !important;
+    padding: 0.25rem 0;
+    line-height: 1.5;
+    white-space: nowrap;
+    z-index: 2;
   }
   .package-card.featured:hover { background: #2a2825; }
   .package-card.featured .package-name { color: var(--white); }
@@ -910,11 +926,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   #diff .section-label { color: rgba(255,255,255,0.35); }
   #diff .section-label::before { background: rgba(255,255,255,0.25); }
   #diff .diff-header {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 3rem;
-    align-items: end;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
     margin-bottom: 2rem;
+  }
+  #diff .diff-header h2,
+  #diff .diff-header .section-label,
+  #diff .diff-header p {
+    text-align: left;
+    justify-self: start;
+  }
+  #diff .diff-header p {
+    max-width: 760px;
+    margin-top: 0.25rem;
   }
   #diff .diff-header h2 {
     font-family: var(--serif);
@@ -955,7 +981,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .diff-icon { color: rgba(255,255,255,0.25); font-size: 1.4rem; }
   @media (max-width: 768px) {
-    #diff .diff-header { grid-template-columns: 1fr; gap: 1.5rem; }
+    #diff .diff-header { align-items: flex-start; gap: 1rem; }
     .diff-item { grid-template-columns: 2rem 1fr; }
     .diff-icon { display: none; }
     .diff-item:hover { margin: 0 -5vw; padding: 2rem 5vw; }
