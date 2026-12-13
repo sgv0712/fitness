@@ -1088,6 +1088,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border: 1px solid rgba(255,255,255,0.35);
     color: #fff;
   }
+  @media (max-width: 768px) {
+    .cta-buttons {
+      grid-template-columns: 1fr;
+      width: min(100%, 360px);
+    }
+  }
   .btn-light {
     display: inline-flex;
     align-items: center;
