@@ -1069,7 +1069,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   #cta h2 em { font-style: italic; }
   #cta p { font-size: 0.9rem; color: rgba(255,255,255,0.5); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 3rem; }
-  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .cta-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    width: min(100%, 760px);
+    margin: 0 auto;
+  }
+  .cta-buttons .cta-booking {
+    grid-column: 1 / -1;
+    width: 100%;
+    justify-content: center;
+  }
+  .cta-buttons > a:not(.cta-booking) {
+    width: 100%;
+    justify-content: center;
+  }
   .btn-light {
     display: inline-flex;
     align-items: center;
@@ -1820,7 +1835,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="btn-primary">
         <span class="btn-icon">↗</span> Записаться на бесплатную консультацию
       </a>
-      <a href="#services" class="btn-outline">Онлайн-сопровождение</a>
     </div>
   </div>
 
@@ -2312,7 +2326,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="fade-up delay-1">Выбери удобное время для бесплатной онлайн-консультации. Познакомимся и обсудим твои цели.</p>
     <p class="fade-up delay-2" style="font-size:0.8rem;color:rgba(255,255,255,0.3);margin-top:0.5rem;letter-spacing:0.05em;">Без оверкоучинга. Без лишнего давления. Только система.</p>
     <div class="cta-buttons fade-up delay-2">
-      <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="btn-light">
+      <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="btn-light cta-booking">
         ↗ Записаться на бесплатную консультацию
       </a>
       <a href="https://t.me/GSMIRNOVFIT" target="_blank" rel="noopener noreferrer" class="btn-light" style="background:transparent;border:1px solid rgba(255,255,255,0.35);color:#fff;">
