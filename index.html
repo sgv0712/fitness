@@ -1793,6 +1793,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
 
   /* Sticky CTA removed: fixed booking bar is not used. */
+  .sticky-cta {
+    display: none;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    z-index: 200;
+    background: var(--ink);
+    padding: 0.85rem 5vw;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .sticky-cta a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  @media (max-width: 768px) { .sticky-cta { display: block; } }
+  /* Add bottom padding on mobile so sticky doesn't cover content */
+  @media (max-width: 768px) { 
+    body { padding-bottom: 56px; background: var(--ink); }
+    footer { margin-bottom: 0; }
+  }
 </style>
 <!-- Яндекс Метрика: замените XXXXXXXX на ваш ID счётчика с metrika.yandex.ru -->
 <!-- <script type="text/javascript">
@@ -2487,6 +2514,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     footerObs.observe(footer);
   }
 </script>
+
+<!-- STICKY SOCIAL LINKS -->
+<div class="sticky-cta" id="stickyCta">
+  <div style="display:flex;gap:0.65rem;justify-content:center;">
+    <a href="https://t.me/GSMIRNOVFIT" target="_blank" rel="noopener noreferrer" style="flex:1;justify-content:center;font-size:0.68rem;">Telegram</a>
+    <a href="https://ig.me/m/gsmirnovfit" target="_blank" rel="noopener noreferrer" style="flex:1;justify-content:center;font-size:0.68rem;">Instagram</a>
+  </div>
+</div>
 
 </body>
 </html>
