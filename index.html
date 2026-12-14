@@ -2372,7 +2372,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="edu-left fade-up">
       <h2>Знания<em style="font-style:italic;"> — это база</em></h2>
       <p>
-        <span class="edu-hours">2000+</span>
+        <span class="edu-hours">24776+</span>
         часов профессионального обучения в области фитнеса, коучинга и нутрициологии.
       </p>
     </div>
@@ -2382,7 +2382,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="edu-tag diploma">Магистр</span>
         <div>
           <div class="edu-name">Спорт высших достижений и система подготовки спортсмена</div>
-          <div class="edu-meta">Российский университет спорта ГЦОЛИФК · магистратура · 2 года 6 месяцев</div>
+          <div class="edu-meta">Российский университет спорта ГЦОЛИФК</div>
         </div>
       </li>
 
@@ -2571,7 +2571,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const countObserver = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting) {
-          let start = 0, end = 2000, duration = 1500;
+          let start = 0, end = 24776, duration = 1500;
           let startTime = null;
           const step = (timestamp) => {
             if (!startTime) startTime = timestamp;
@@ -2579,7 +2579,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             const val = Math.floor(progress * end);
             eduHours.textContent = val.toLocaleString() + '+';
             if (progress < 1) requestAnimationFrame(step);
-            else eduHours.textContent = '2000+';
+            else eduHours.textContent = '24 776+';
           };
           requestAnimationFrame(step);
           countObserver.unobserve(e.target);
