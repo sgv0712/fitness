@@ -1931,6 +1931,33 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .packages-cta:hover { opacity: 0.9; }
 
+
+  /* ── HERO OFFER ── */
+  .hero-offer { max-width: 34rem; color: var(--ink-soft); font-size: clamp(0.95rem, 1.25vw, 1.08rem); line-height: 1.7; margin: -0.5rem 0 1.5rem; }
+  .hero-slogan { margin-bottom: 2rem; }
+  @media (max-width: 768px) {
+    .hero-offer { color: var(--ink); font-size: 0.94rem; line-height: 1.6; margin: 0 0 1.15rem; }
+    .hero-slogan { font-size: 0.95rem; margin-bottom: 1.5rem; }
+  }
+  /* ── CLIENT CASE SCENARIOS ── */
+  #cases { background: var(--bg-alt); }
+  .cases-intro { max-width: 720px; margin-bottom: 2.5rem; }
+  .cases-intro h2 { font-family: var(--serif); font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 300; line-height: 1.15; margin-bottom: 1rem; }
+  .cases-intro p { color: var(--ink-soft); font-size: 0.95rem; line-height: 1.8; }
+  .cases-grid { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--border); }
+  .case-card { padding: 2rem; background: var(--bg); border-right: 1px solid var(--border); }
+  .case-card:last-child { border-right: 0; }
+  .case-number { font-family: var(--serif); font-size: 1.5rem; color: var(--ink-muted); margin-bottom: 1.25rem; }
+  .case-card h3 { font-family: var(--serif); font-size: 1.45rem; font-weight: 400; line-height: 1.25; margin-bottom: 0.8rem; }
+  .case-card p { color: var(--ink-soft); font-size: 0.85rem; line-height: 1.75; }
+  .cases-note { margin-top: 1.25rem; color: var(--ink-muted); font-size: 0.75rem; line-height: 1.7; }
+  .cases-contact { display: inline-flex; margin-top: 1.5rem; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--ink-muted); padding-bottom: 0.2rem; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; }
+  @media (max-width: 768px) {
+    .cases-grid { grid-template-columns: 1fr; }
+    .case-card { padding: 1.5rem; border-right: 0; border-bottom: 1px solid var(--border); }
+    .case-card:last-child { border-bottom: 0; }
+  }
+
 </style>
 
 
@@ -1955,7 +1982,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><a href="#about">О себе</a></li>
     <li><a href="#services">Услуги</a></li>
     <li><a href="#philosophy">Философия</a></li>
-    <li><a href="#results">Результаты</a></li>
+    <li><a href="#results">Мои показатели</a></li>
+    <li><a href="#cases">Кейсы</a></li>
     <li><a href="#faq">FAQ</a></li>
     <li><a href="#cta">Контакты</a></li>
   </ul>
@@ -1974,10 +2002,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <em>Герман</em>
       Смирнов
     </h1>
+    <p class="hero-offer fade-up delay-2">Индивидуальное онлайн-сопровождение: тренировки, питание и привычки — в единой системе, адаптированной под твой образ жизни.</p>
     <p class="hero-slogan fade-up delay-2">Свобода — это не отсутствие дисциплины. Это когда дисциплина стала твоей природой.</p>
     <div class="hero-btns fade-up delay-3">
       <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="btn-primary">
-        Записаться на консультацию
+        Бесплатная консультация
       </a>
       <a href="#services" class="btn-outline">Услуги и цены</a>
     </div>
@@ -2366,13 +2395,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   </div>
 </section>
+<!-- CLIENT CASES: TYPICAL REQUESTS, NOT TESTIMONIALS -->
+<section id="cases">
+  <div class="section-label fade-up">Клиентские задачи</div>
+  <div class="cases-intro fade-up">
+    <h2>Система начинается<em style="font-style:italic;"> с твоей реальности</em></h2>
+    <p>Не подгоняю человека под готовый шаблон. Сначала разбираемся, что именно мешает двигаться к цели, а затем собираем работающий план — с учётом графика, опыта и привычек.</p>
+  </div>
+  <div class="cases-grid">
+    <article class="case-card fade-up">
+      <div class="case-number">01</div>
+      <h3>Вернуться к регулярным тренировкам</h3>
+      <p>Если занятия постоянно откладываются, начинаем не с максимальной нагрузки, а с реалистичного расписания, подходящего уровня сложности и понятных ориентиров прогресса.</p>
+    </article>
+    <article class="case-card fade-up delay-1">
+      <div class="case-number">02</div>
+      <h3>Выстроить питание без крайностей</h3>
+      <p>Разбираем текущий рацион, предпочтения и режим дня. Формируем понятную структуру питания, которую можно соблюдать в обычной жизни, а не только в идеальных условиях.</p>
+    </article>
+    <article class="case-card fade-up delay-2">
+      <div class="case-number">03</div>
+      <h3>Встроить движение в плотный график</h3>
+      <p>Подбираем частоту, продолжительность и формат занятий под реальные временные возможности. План должен поддерживать жизнь, а не конкурировать с работой и отдыхом.</p>
+    </article>
+  </div>
+  <p class="cases-note">Это примеры типовых задач и принципа работы, а не истории конкретных клиентов, отзывы или обещание определённого результата. Персональные кейсы и отзывы публикуются только с согласия клиентов и на основе подтверждённых данных.</p>
+  <a class="cases-contact" href="https://t.me/GSMIRNOVFIT" target="_blank" rel="noopener">Обсудить свою задачу в Telegram →</a>
+</section>
 <section id="education">
   <div class="section-label fade-up">Образование</div>
   <div class="edu-grid">
     <div class="edu-left fade-up">
       <h2>Знания<em style="font-style:italic;"> — это база</em></h2>
       <p>
-        <span class="edu-hours">24776+</span>
+        <span class="edu-hours">2000+</span>
         часов профессионального обучения в области фитнеса, коучинга и нутрициологии.
       </p>
     </div>
@@ -2459,7 +2515,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="faq-item">
       <div class="faq-q">Как проходят первые 28 дней? <span class="faq-toggle">+</span></div>
-      <div class="faq-a">Начинаем с анкеты и разбора: цели, ритм жизни, ограничения. Затем — программа тренировок и питания. В течение 28 дней: ежедневная связь в мессенджере, раз в неделю корректировка по результатам. Без самостоятельного плавания.</div>
+      <div class="faq-a">Начинаем с анкеты и разбора: цели, ритм жизни, ограничения. Затем — программа тренировок и питания. В течение 28 дней: ежедневная связь в мессенджере и еженедельная корректировка по результатам. Тебе не придётся разбираться во всём самостоятельно.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Сколько времени нужно на тренировки? <span class="faq-toggle">+</span></div>
@@ -2571,7 +2627,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const countObserver = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting) {
-          let start = 0, end = 24776, duration = 1500;
+          let start = 0, end = 2000, duration = 1500;
           let startTime = null;
           const step = (timestamp) => {
             if (!startTime) startTime = timestamp;
@@ -2579,7 +2635,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             const val = Math.floor(progress * end);
             eduHours.textContent = val.toLocaleString() + '+';
             if (progress < 1) requestAnimationFrame(step);
-            else eduHours.textContent = '24 776+';
+            else eduHours.textContent = '2 000+';
           };
           requestAnimationFrame(step);
           countObserver.unobserve(e.target);
