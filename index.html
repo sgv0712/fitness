@@ -1980,6 +1980,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 #services .services-intro p, #process .cases-intro p { font-family:var(--sans); font-size:0.95rem; line-height:1.8; }
 #services .package-price-val { font-family:var(--serif); font-size:clamp(1.8rem,2.4vw,2.35rem); font-weight:300; line-height:1.2; margin:0.75rem 0; }
 #services .package-badge, #services .pkg-toggle, #services .package-includes, #services .service-cta, #services .packages-cta, #process .cases-contact, .site-socials { font-family:var(--sans); }
+
+/* Airy transparent navigation and outline buttons. */
+nav#navbar { background:rgba(247,245,242,0.22); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-bottom-color:transparent; transition:background .25s,border-color .25s; }
+nav#navbar.scrolled { background:rgba(247,245,242,0.65); border-bottom-color:rgba(26,25,23,0.09); }
+nav#navbar .nav-links.is-open { background:rgba(247,245,242,0.96); }
+.nav-cta, .btn-primary, .btn-outline, .packages-cta { background:transparent; color:var(--ink); border:1px solid rgba(26,25,23,0.32); box-sizing:border-box; }
+.nav-cta:hover, .btn-primary:hover, .btn-outline:hover, .packages-cta:hover { background:rgba(26,25,23,0.05); color:var(--ink); border-color:var(--ink); opacity:1; }
+.btn-light, .btn-outline-white { background:transparent; color:var(--white); border:1px solid rgba(255,255,255,0.4); box-sizing:border-box; }
+.btn-light:hover, .btn-outline-white:hover { background:rgba(255,255,255,0.08); color:var(--white); border-color:rgba(255,255,255,0.75); }
 </style>
 
 
