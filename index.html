@@ -1964,8 +1964,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 /* Service card price spacing: scoped to coaching packages */
-#tab-packages .package-price-val { display:flex; flex-wrap:wrap; align-items:baseline; column-gap:0.5rem; row-gap:0.3rem; line-height:1.35; margin:0.65rem 0 0.8rem; min-height:0; }
-#tab-packages .coaching-price-amount { white-space:nowrap; }
+#tab-packages .package-price-val { display:flex; flex-wrap:wrap; align-items:baseline; column-gap:0.65rem; row-gap:0.5rem; line-height:1.35; margin:0.75rem 0; min-height:0; }
+#tab-packages .package-price-val .coaching-price-amount { font-family:var(--serif); font-size:clamp(1.8rem, 2.4vw, 2.35rem); font-weight:300; line-height:1.2; letter-spacing:normal; color:inherit; white-space:nowrap; }
+#tab-packages .package-price-val .coaching-price-period { color:var(--ink-muted); }
+#tab-packages .package-card.featured .package-price-val .coaching-price-period { color:rgba(255,255,255,0.65); }
 #tab-packages .coaching-price-period { font-family:var(--sans); font-size:0.75rem; line-height:1.5; font-weight:400; white-space:nowrap; }
 #tab-packages .package-desc { line-height:1.65; }
 </style>
