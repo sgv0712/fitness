@@ -1962,6 +1962,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .case-card:last-child { border-bottom: 0; }
   }
 
+
+/* Service card price spacing: scoped to coaching packages */
+#tab-packages .package-price-val { display:flex; flex-wrap:wrap; align-items:baseline; column-gap:0.5rem; row-gap:0.3rem; line-height:1.35; margin:0.65rem 0 0.8rem; min-height:0; }
+#tab-packages .coaching-price-amount { white-space:nowrap; }
+#tab-packages .coaching-price-period { font-family:var(--sans); font-size:0.75rem; line-height:1.5; font-weight:400; white-space:nowrap; }
+#tab-packages .package-desc { line-height:1.65; }
 </style>
 
 
@@ -2149,6 +2155,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
     </div>
+
+    <div style="margin:1rem 0 0.5rem;text-align:center;">
+      <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="packages-cta" onclick="if (typeof ym === 'function') ym(114915423, 'reachGoal', 'free_consultation_click');">
+        Записаться на бесплатную консультацию
+      </a>
+    </div>
+
+    <div class="packages-conditions" style="margin-top:0.5rem;padding:0.9rem 1.5rem;background:var(--bg-alt);border:1px solid var(--border);font-family:var(--sans);font-size:0.72rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:1.5rem;">
+      <span>— Полная предоплата</span>
+      <span>— Разовая оплата программы</span>
+      <span>— Условия оплаты уточняются на консультации</span>
+      <span>— Регулярное сопровождение не входит</span>
+    </div>
   </div>
 
   <!-- Packages -->
@@ -2159,7 +2178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-badge">Personal Coaching</div>
         <div class="package-name">Персональное сопровождение</div>
         <div class="package-desc">30 дней индивидуальной работы. Ты занимаешься самостоятельно, я помогаю выстроить систему и адаптирую её по результатам.</div>
-        <div class="package-price-val">9 900 ₽ / 30 дней</div>
+        <div class="package-price-val"><span class="coaching-price-amount">9 900 ₽</span><span class="coaching-price-period">/ 30 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle open" aria-expanded="true">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
@@ -2177,7 +2196,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-badge">Lifestyle Coaching</div>
         <div class="package-name">Комплексное сопровождение</div>
         <div class="package-desc">90 дней системной работы над физической формой, питанием, восстановлением и устойчивыми привычками.</div>
-        <div class="package-price-val" style="color:var(--white);">26 900 ₽ / 90 дней</div>
+        <div class="package-price-val" style="color:var(--white);"><span class="coaching-price-amount">26 900 ₽</span><span class="coaching-price-period">/ 90 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false" style="color:rgba(255,255,255,0.4);">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
@@ -2217,7 +2236,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-badge">Private Coaching</div>
         <div class="package-name">Премиальное сопровождение</div>
         <div class="package-desc">30 дней персонального сопровождения с четырьмя индивидуальными занятиями онлайн и приоритетной поддержкой. Очный формат — по договорённости.</div>
-        <div class="package-price-val">от 19 900 ₽ / 30 дней</div>
+        <div class="package-price-val"><span class="coaching-price-amount">от 19 900 ₽</span><span class="coaching-price-period">/ 30 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
