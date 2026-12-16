@@ -2018,6 +2018,10 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 #guarantees .guarantees-split,#cta{min-height:0;}
 #cta .cta-inner{padding-block:0;}
 @media(max-width:768px){:root{--section-space:1.75rem;--section-label-space:1.25rem;}}
+</style><style>
+/* Keep the complete hero information group closer to the navigation. */
+@media(min-width:769px){#hero .hero-left{justify-content:flex-start;padding-top:clamp(5rem,9vh,7rem);padding-bottom:3rem;}}
+@media(max-width:768px){#hero .hero-left{padding-top:5rem;}}
 </style></head>
 <body>
 <!-- Yandex.Metrika noscript -->
