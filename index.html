@@ -2042,6 +2042,19 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 #hero,#hero .hero-left{min-height:0;}
 #hero .hero-left{padding-top:calc(5.5rem + 38px);padding-bottom:2.5rem;}
 }
+</style><style>
+@media(min-width:769px){
+#tab-packages .packages-grid{grid-template-rows:auto auto auto auto auto auto auto auto;row-gap:0;}
+#tab-packages .packages-grid .package-card{display:grid;grid-template-rows:subgrid;grid-row:span 8;align-items:start;row-gap:.75rem;}
+#tab-packages .package-card>.package-badge{grid-row:1;}
+#tab-packages .package-card>.package-name{grid-row:2;}
+#tab-packages .package-card>.package-desc{grid-row:3;min-height:0;}
+#tab-packages .package-card>.package-price-val{grid-row:4;}
+#tab-packages .package-card>.pkg-toggle{grid-row:5;}
+#tab-packages .package-card>.package-includes{grid-row:6;}
+#tab-packages .package-card>div:not([class]){grid-row:7;}
+#tab-packages .package-card>.service-cta{grid-row:8;align-self:end;}
+}
 </style></head>
 <body>
 <!-- Yandex.Metrika noscript -->
