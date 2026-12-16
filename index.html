@@ -2005,6 +2005,19 @@ font-family:var(--sans);font-size:.78rem;font-weight:500;letter-spacing:.1em;lin
 .cta-buttons .btn-light {width:100%;box-sizing:border-box;}
 @media(max-width:768px){.nav-cta,.btn-primary,.btn-outline,.btn-light,.btn-outline-white,.packages-cta,.service-cta,.cases-contact,.tab-btn,.pkg-toggle,.hero-btns .btn-primary,.hero-btns .btn-outline,.cta-buttons .btn-light{font-size:.72rem;letter-spacing:.1em;}}
 @media(max-width:420px){.nav-cta,.btn-primary,.btn-outline,.btn-light,.btn-outline-white,.packages-cta,.service-cta,.cases-contact,.tab-btn,.pkg-toggle,.hero-btns .btn-primary,.hero-btns .btn-outline,.cta-buttons .btn-light{font-size:.66rem;}}
+</style><style>
+/* Shared vertical rhythm for landing sections */
+:root{--section-space:clamp(2rem,3.2vw,3.5rem);--section-label-space:clamp(1.25rem,2vw,2rem);}
+main > section:not(#hero):not(#guarantees){padding-block:var(--section-space);}
+main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space);}
+#about .about-grid{margin-bottom:var(--section-space);}
+#forwhom h2{margin-bottom:var(--section-label-space);}
+#process .cases-intro{margin-bottom:var(--section-label-space);}
+#process .cases-contact{margin-top:1.25rem;}
+#guarantees .guarantees-content{padding-block:var(--section-space);}
+#guarantees .guarantees-split,#cta{min-height:0;}
+#cta .cta-inner{padding-block:0;}
+@media(max-width:768px){:root{--section-space:1.75rem;--section-label-space:1.25rem;}}
 </style></head>
 <body>
 <!-- Yandex.Metrika noscript -->
