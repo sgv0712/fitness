@@ -2022,6 +2022,15 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 /* Keep the complete hero information group closer to the navigation. */
 @media(min-width:769px){#hero .hero-left{justify-content:flex-start;padding-top:clamp(6.5rem,12vh,9rem);padding-bottom:3rem;}}
 @media(max-width:768px){#hero .hero-left{padding-top:5.5rem;}}
+</style><style>
+/* Independent card flow prevents optional rows from overlapping. */
+#tab-packages .packages-grid{grid-template-rows:none;align-items:stretch;}
+#tab-packages .packages-grid .package-card{display:flex;flex-direction:column;grid-row:auto;grid-template-rows:none;align-items:stretch;min-width:0;gap:.75rem;}
+#tab-packages .package-card > *{position:relative;grid-row:auto;min-width:0;flex-shrink:0;}
+#tab-packages .package-card .package-includes{position:static;height:auto;max-height:none;overflow:visible;}
+#tab-packages .package-card .service-cta{margin-top:auto!important;align-self:flex-start;padding-top:.75rem;}
+#tab-packages .package-card .pkg-toggle{width:100%;align-self:stretch;}
+@media(max-width:768px){#tab-packages .package-card .package-name,#tab-packages .package-card .package-desc{min-height:0;}}
 </style></head>
 <body>
 <!-- Yandex.Metrika noscript -->
@@ -2218,10 +2227,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-name">Персональное сопровождение</div>
         <div class="package-desc">30 дней индивидуальной работы. Ты занимаешься самостоятельно, я помогаю выстроить систему и адаптирую её по результатам.</div>
         <div class="package-price-val"><span class="coaching-price-amount">14 900 ₽</span><span class="coaching-price-period">/ 30 дней</span></div>
-        <button class="pkg-toggle pkg-ind-toggle open" aria-expanded="true">
+        <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
-        <ul class="package-includes pkg-ind-body" style="display:flex;">
+        <ul class="package-includes pkg-ind-body" style="display:none;">
           <li><span class="check">✓</span>Оценка физической формы и целей</li>
           <li><span class="check">✓</span>Индивидуальная программа активности</li>
           <li><span class="check">✓</span>Рекомендации по питанию и восстановлению</li>
@@ -2235,7 +2244,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-badge">Lifestyle Coaching · рекомендуемый формат</div>
         <div class="package-name">Комплексное сопровождение</div>
         <div class="package-desc">90 дней системной работы над физической формой, питанием, восстановлением и устойчивыми привычками.</div>
-        <div class="package-price-val" style="color:var(--white);"><span class="coaching-price-amount">39 900 ₽</span><span class="coaching-price-period">/ 90 дней</span></div><p class="booking-note">Выгода 4 800 ₽ по сравнению с тремя месяцами Personal Coaching.</p>
+        <div class="package-price-val" style="color:var(--white);"><span class="coaching-price-amount">39 900 ₽</span><span class="coaching-price-period">/ 90 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false" style="color:rgba(255,255,255,0.4);">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
