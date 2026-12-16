@@ -2055,7 +2055,20 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 #tab-packages .package-card>div:not([class]){grid-row:7;}
 #tab-packages .package-card>.service-cta{grid-row:8;align-self:end;}
 }
-</style><style>#hero .hero-video,#hero .hero-photo-wrap img{object-position:center center;}</style></head>
+</style><style>#hero .hero-video,#hero .hero-photo-wrap img{object-position:center center;}</style><style>
+/* New components use the original landing typography roles. */
+#process .cases-intro h2{font-family:var(--serif);font-size:clamp(2rem,3.5vw,3rem);}
+#process .case-card h3,#services .service-name{font-family:var(--serif);font-size:1.25rem;}
+#services .package-name{font-family:var(--serif);font-size:1.2rem;}
+#process .case-card p,#services .service-desc{font-family:var(--sans);font-size:.88rem;}
+#services .package-desc,#services .package-includes li{font-family:var(--sans);font-size:.82rem;}
+#services .package-badge{font-size:.62rem;}
+#services .coaching-price-period{font-family:var(--sans);font-size:.75rem;}
+#services .booking-note,.site-socials{font-family:var(--sans);font-size:.78rem;}
+#process .case-number{font-family:var(--serif);font-size:2rem;}
+#tab-packages .package-card>div:not([class]) div[style*="font-size:0.58rem"]{font-size:.72rem!important;}
+#tab-packages .package-card>div:not([class]) div[style*="font-size:0.65rem"]{font-size:.68rem!important;}
+</style></head>
 <body>
 <!-- Yandex.Metrika noscript -->
 <noscript><div><img src="https://mc.yandex.ru/watch/114915423" style="position:absolute; left:-9999px;" alt=""></div></noscript>
