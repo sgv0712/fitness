@@ -2069,6 +2069,13 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 #tab-packages .package-card>div:not([class]) div[style*="font-size:0.58rem"]{font-size:.72rem!important;}
 #tab-packages .package-card>div:not([class]) div[style*="font-size:0.65rem"]{font-size:.68rem!important;}
 </style><style>#tab-training .training-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;align-items:stretch}#tab-training .package-card{display:flex;flex-direction:column;grid-row:auto;gap:.75rem;min-width:0;align-items:stretch}#tab-training .package-card>div:not([class]){width:100%;box-sizing:border-box}#tab-training .package-card .pkg-toggle{width:100%}#tab-training .package-card>div:not([class]) div[style*="font-size:0.58rem"]{font-size:.72rem!important;}#tab-training .package-card>div:not([class]) div[style*="font-size:0.65rem"]{font-size:.68rem!important;}#tab-training .service-cta{margin-top:auto}@media(max-width:768px){#tab-training .training-grid{grid-template-columns:1fr}}</style>
+
+<style>
+#services .services-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:0;}
+#services .services-tabs .tab-btn{min-width:0;white-space:normal;text-align:center;padding:.75rem .25rem;margin-bottom:-1px;}
+@media(max-width:768px){#services .services-tabs .tab-btn{font-size:.64rem;letter-spacing:.025em;line-height:1.25;min-height:48px;padding:.65rem .1rem;}}
+@media(max-width:360px){#services .services-tabs .tab-btn{font-size:.57rem;letter-spacing:0;}}
+</style>
 </head>
 <body>
 <!-- Yandex.Metrika noscript -->
@@ -2182,7 +2189,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="services-tabs">
     <button class="tab-btn active" data-tab="packages">Сопровождение</button>
     <button class="tab-btn" data-tab="individual">Самостоятельно</button>
-    <button class="tab-btn" data-tab="training">Персональные тренировки</button>
+    <button class="tab-btn" data-tab="training">Тренировки</button>
   </div>
 
   <!-- Individual -->
@@ -2192,7 +2199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="service-card fade-up">
         <div class="package-badge">01</div>
         <div class="service-name">Программа тренировок</div>
-        <div class="service-desc">Индивидуальная программа на 4 недели — под твою цель, уровень и условия. Зал или дома. С описанием техники и видео-ссылками.</div>
+        <div class="service-desc">Тренируйся самостоятельно по понятному плану, адаптированному к твоим возможностям и условиям — дома или в зале.</div>
         <div class="package-price-val">2 990 ₽</div>
         <ul class="package-includes">
           <li><span class="check">✓</span>Анализ уровня и целей</li>
@@ -2205,7 +2212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="service-card fade-up delay-1">
         <div class="package-badge">02</div>
         <div class="service-name">Программа питания</div>
-        <div class="service-desc">Рацион под твою цель с учётом предпочтений, режима и образа жизни. Без жёстких ограничений.</div>
+        <div class="service-desc">Выстрой питание, которое вписывается в твой образ жизни, учитывает вкусовые предпочтения и помогает двигаться к цели.</div>
         <div class="package-price-val">3 490 ₽</div>
         <ul class="package-includes">
           <li><span class="check">✓</span>Расчёт КБЖУ</li>
@@ -2253,30 +2260,30 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="package-card fade-up delay-0">
         <div class="package-badge">Personal Coaching</div>
         <div class="package-name">Персональное сопровождение</div>
-        <div class="package-desc">30 дней комплексной работы. 8 персональных онлайн-тренировок по 60 минут в реальном времени — 2 раза в неделю.</div>
+        <div class="package-desc">Выстрой системный подход к тренировкам, питанию и восстановлению. Для тех, кто хочет начать осознанно и двигаться к цели с поддержкой тренера.</div>
         <div class="package-price-val"><span class="coaching-price-amount">24 900 ₽</span><span class="coaching-price-period">/ 30 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false"><span>Что входит</span><span class="pkg-toggle-icon">+</span></button>
-        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>8 персональных онлайн-тренировок по 60 минут</li><li><span class="check">✓</span>Индивидуальная программа тренировок</li><li><span class="check">✓</span>Индивидуальная программа питания</li><li><span class="check">✓</span>Работа с образом жизни и восстановлением</li><li><span class="check">✓</span>Еженедельная оценка и корректировка</li><li><span class="check">✓</span>Регулярная поддержка в мессенджере</li></ul>
+        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Персональные онлайн-тренировки в реальном времени по 60 минут</li><li><span class="check">✓</span>Индивидуальная программа тренировок</li><li><span class="check">✓</span>Индивидуальная программа питания</li><li><span class="check">✓</span>Работа с образом жизни и восстановлением</li><li><span class="check">✓</span>Еженедельная оценка и корректировка</li><li><span class="check">✓</span>Регулярная поддержка в мессенджере</li></ul>
         <div style="margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--border);font-size:.8rem;">8 занятий · 2 раза в неделю · 30 дней</div>
         <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="service-cta">Записаться на консультацию →</a>
       </div>
       <div class="package-card featured fade-up delay-1">
         <div class="package-badge">Lifestyle Coaching · рекомендуемый формат</div>
         <div class="package-name">Комплексное сопровождение</div>
-        <div class="package-desc">90 дней комплексной работы. 24 персональные онлайн-тренировки по 60 минут в реальном времени — 2 раза в неделю.</div>
+        <div class="package-desc">Сформируй устойчивые привычки и сделай заботу о себе частью повседневной жизни. Для тех, кто нацелен на долгосрочные изменения.</div>
         <div class="package-price-val"><span class="coaching-price-amount">69 900 ₽</span><span class="coaching-price-period">/ 90 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false"><span>Что входит</span><span class="pkg-toggle-icon">+</span></button>
-        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>24 персональные онлайн-тренировки по 60 минут</li><li><span class="check">✓</span>Индивидуальная программа тренировок</li><li><span class="check">✓</span>Индивидуальная программа питания</li><li><span class="check">✓</span>Работа с образом жизни и восстановлением</li><li><span class="check">✓</span>Еженедельная оценка и корректировка</li><li><span class="check">✓</span>Регулярная поддержка в мессенджере</li></ul>
+        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Персональные онлайн-тренировки в реальном времени по 60 минут</li><li><span class="check">✓</span>Индивидуальная программа тренировок</li><li><span class="check">✓</span>Индивидуальная программа питания</li><li><span class="check">✓</span>Работа с образом жизни и восстановлением</li><li><span class="check">✓</span>Еженедельная оценка и корректировка</li><li><span class="check">✓</span>Регулярная поддержка в мессенджере</li></ul>
         <div style="margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--border);font-size:.8rem;">24 занятия · 2 раза в неделю · 90 дней · экономия 4 800 ₽ относительно трёх пакетов Personal</div>
         <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="service-cta">Записаться на консультацию →</a>
       </div>
       <div class="package-card fade-up delay-2">
         <div class="package-badge">Private Coaching</div>
         <div class="package-name">Премиальное сопровождение</div>
-        <div class="package-desc">30 дней комплексной работы. 12 персональных онлайн-тренировок по 60 минут в реальном времени — 3 раза в неделю.</div>
+        <div class="package-desc">Более интенсивный ритм персональной работы для тех, кто готов уделять больше времени физическому развитию и системно двигаться к своим целям.</div>
         <div class="package-price-val"><span class="coaching-price-amount">34 900 ₽</span><span class="coaching-price-period">/ 30 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false"><span>Что входит</span><span class="pkg-toggle-icon">+</span></button>
-        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>12 персональных онлайн-тренировок по 60 минут</li><li><span class="check">✓</span>Индивидуальная программа тренировок</li><li><span class="check">✓</span>Индивидуальная программа питания</li><li><span class="check">✓</span>Работа с образом жизни и восстановлением</li><li><span class="check">✓</span>Еженедельная оценка и корректировка</li><li><span class="check">✓</span>Регулярная поддержка в мессенджере</li></ul>
+        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Персональные онлайн-тренировки в реальном времени по 60 минут</li><li><span class="check">✓</span>Индивидуальная программа тренировок</li><li><span class="check">✓</span>Индивидуальная программа питания</li><li><span class="check">✓</span>Работа с образом жизни и восстановлением</li><li><span class="check">✓</span>Еженедельная оценка и корректировка</li><li><span class="check">✓</span>Регулярная поддержка в мессенджере</li></ul>
         <div style="margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--border);font-size:.8rem;">12 занятий · 3 раза в неделю · 30 дней</div>
         <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="service-cta">Записаться на консультацию →</a>
       </div>
@@ -2299,12 +2306,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="package-card featured fade-up delay-1">
         <div class="package-badge">Онлайн</div>
         <div class="package-name">Онлайн-тренировки</div>
-        <div class="package-desc">Тренировка по видеосвязи — ты двигаешься, я корректирую технику в реальном времени. Живой контроль и обратная связь в момент.</div>
+        <div class="package-desc">Тренируйся с персональным тренером из любой точки мира. Встраивай занятия в свой график, не привязываясь к конкретному залу.</div>
         <div class="package-price-val" style="color:var(--white);">от 7 800 ₽</div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false" style="color:rgba(255,255,255,0.4);">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
-        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Контроль техники live</li><li><span class="check">✓</span>Коррекция нагрузки</li><li><span class="check">✓</span>Обратная связь сразу</li><li><span class="check">✓</span>Разовая тренировка — 2 000 ₽</li></ul>
+        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Контроль техники по видеосвязи в реальном времени</li><li><span class="check">✓</span>Коррекция нагрузки</li><li><span class="check">✓</span>Обратная связь сразу</li><li><span class="check">✓</span>Разовая тренировка — 2 000 ₽</li></ul>
         <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid rgba(255,255,255,0.12);">
           <div style="font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.5rem;color:rgba(255,255,255,0.5);">Занятия онлайн / мес</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);">
@@ -2332,12 +2339,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="package-card fade-up delay-2">
         <div class="package-badge">Очно</div>
         <div class="package-name">Очные тренировки</div>
-        <div class="package-desc">Живая тренировка в Москве — зал, дом, улица или парк. Полный контроль техники, нагрузки и темпа. Место и время — по договорённости.</div>
+        <div class="package-desc">Для тех, кто ценит личное присутствие тренера и хочет увереннее двигаться, развивать силу и совершенствовать технику упражнений.</div>
         <div class="package-price-val">от 11 700 ₽</div>
         <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false">
           <span>Что входит</span><span class="pkg-toggle-icon">+</span>
         </button>
-        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Москва, место по договорённости</li><li><span class="check">✓</span>Полный контроль техники</li><li><span class="check">✓</span>Индивидуальный темп</li><li><span class="check">✓</span>Разовая тренировка — 3 000 ₽</li></ul>
+        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Москва — зал, дом, улица или парк по договорённости</li><li><span class="check">✓</span>Полный контроль техники</li><li><span class="check">✓</span>Индивидуальный темп</li><li><span class="check">✓</span>Разовая тренировка — 3 000 ₽</li></ul>
         <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--border);">
           <div style="font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.5rem;color:var(--ink-soft);">Занятия очно / мес</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);">
