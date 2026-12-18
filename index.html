@@ -2052,6 +2052,64 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 <style>
 #tab-training .package-card > .service-cta{align-self:flex-start;justify-self:start;justify-content:flex-start;text-align:left;}
 </style>
+
+<style id="brand-hero-and-button-consistency">
+  /* Keep the brand descriptor on one line without changing the typeface. */
+  .hero-eyebrow {
+    white-space: nowrap;
+    font-size: clamp(0.72rem, 2.2vw, 1.35rem);
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+  }
+
+  /* Match the primary action buttons to the header booking button. */
+  .hero-btns .btn-primary,
+  .hero-btns .btn-outline,
+  .packages-cta,
+  .cta-buttons .btn-light,
+  .btn-light,
+  .btn-outline-white,
+  .service-cta,
+  .cases-contact {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+    box-sizing: border-box;
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @media (max-width: 768px) {
+    .hero-btns .btn-primary,
+    .hero-btns .btn-outline,
+    .packages-cta,
+    .cta-buttons .btn-light,
+    .btn-light,
+    .btn-outline-white,
+    .service-cta,
+    .cases-contact {
+      font-size: 0.72rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero-btns .btn-primary,
+    .hero-btns .btn-outline,
+    .packages-cta,
+    .cta-buttons .btn-light,
+    .btn-light,
+    .btn-outline-white,
+    .service-cta,
+    .cases-contact {
+      font-size: 0.66rem;
+    }
+  }
+</style>
+
 </head>
 <body>
 <!-- Yandex.Metrika noscript -->
