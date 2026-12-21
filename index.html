@@ -1966,6 +1966,16 @@ nav#navbar .nav-links.is-open { background:rgba(247,245,242,0.96); }
 .btn-light, .btn-outline-white { background:transparent; color:var(--white); border:1px solid rgba(255,255,255,0.4); box-sizing:border-box; }
 .btn-light:hover, .btn-outline-white:hover { background:rgba(255,255,255,0.08); color:var(--white); border-color:rgba(255,255,255,0.75); }
 .booking-note{font-family:var(--sans);font-size:.78rem;line-height:1.65;margin:.75rem 0;color:inherit;opacity:.8} .package-card.featured .booking-note{color:var(--white)}
+
+  /* ── CLIENT TRANSFORMATIONS ── */
+  #reviews { padding: clamp(4rem, 8vw, 8rem) 4vw; }
+  #reviews .section-label { margin-bottom: 2.5rem; }
+  .reviews-intro { max-width: 42rem; margin: 0 0 2.75rem; color: var(--ink-soft); font-family: var(--sans); font-size: .95rem; line-height: 1.8; }
+  .reviews-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2.2vw, 2rem); }
+  .review-card { min-width: 0; margin: 0; overflow: hidden; background: #111214; }
+  .review-card img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.32; object-fit: contain; background: #111214; }
+  .review-card figcaption { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 1rem .95rem; color: rgba(255,255,255,.82); font-family: var(--sans); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; border-top: 1px solid rgba(255,255,255,.35); }
+  @media (max-width: 680px) { #reviews { padding-left: 5vw; padding-right: 5vw; } .reviews-grid { grid-template-columns: 1fr; gap: 1.25rem; } .review-card img { aspect-ratio: 1 / 1.28; } }
 </style>
 
 
@@ -2551,8 +2561,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 <!-- CLIENT REVIEWS -->
-<section id="reviews">
-  <div class="section-label fade-up">Отзывы клиентов</div>
+<section id="reviews" aria-labelledby="reviews-title">
+  <div class="section-label fade-up" id="reviews-title">Отзывы клиентов</div>
+  <p class="reviews-intro fade-up">Результаты индивидуальной работы. У каждого своя отправная точка, цели и темп изменений.</p>
+  <div class="reviews-grid">
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_01.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_02.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_03.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_04.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_05.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_06.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_07.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_08.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_09.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_10.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+  </div>
 </section>
 
 <section id="education">
