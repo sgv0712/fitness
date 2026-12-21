@@ -1967,15 +1967,28 @@ nav#navbar .nav-links.is-open { background:rgba(247,245,242,0.96); }
 .btn-light:hover, .btn-outline-white:hover { background:rgba(255,255,255,0.08); color:var(--white); border-color:rgba(255,255,255,0.75); }
 .booking-note{font-family:var(--sans);font-size:.78rem;line-height:1.65;margin:.75rem 0;color:inherit;opacity:.8} .package-card.featured .booking-note{color:var(--white)}
 
-  /* ── CLIENT TRANSFORMATIONS ── */
-  #reviews { padding: clamp(4rem, 8vw, 8rem) 4vw; }
+  /* ── CLIENT TRANSFORMATIONS CAROUSEL ── */
+  #reviews { padding: clamp(4rem, 8vw, 8rem) 4vw; overflow: hidden; }
   #reviews .section-label { margin-bottom: 2.5rem; }
   .reviews-intro { max-width: 42rem; margin: 0 0 2.75rem; color: var(--ink-soft); font-family: var(--sans); font-size: .95rem; line-height: 1.8; }
-  .reviews-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2.2vw, 2rem); }
-  .review-card { min-width: 0; margin: 0; overflow: hidden; background: #111214; }
+  .reviews-carousel { position: relative; }
+  .reviews-track { display: flex; gap: clamp(1rem, 2vw, 1.75rem); overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding: 0 0 .75rem; -webkit-overflow-scrolling: touch; }
+  .reviews-track::-webkit-scrollbar { display: none; }
+  .review-card { flex: 0 0 calc((100% - 3.5rem) / 3); min-width: 0; margin: 0; overflow: hidden; background: #111214; scroll-snap-align: start; }
   .review-card img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.32; object-fit: contain; background: #111214; }
   .review-card figcaption { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 1rem .95rem; color: rgba(255,255,255,.82); font-family: var(--sans); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; border-top: 1px solid rgba(255,255,255,.35); }
-  @media (max-width: 680px) { #reviews { padding-left: 5vw; padding-right: 5vw; } .reviews-grid { grid-template-columns: 1fr; gap: 1.25rem; } .review-card img { aspect-ratio: 1 / 1.28; } }
+  .reviews-controls { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 1.6rem; }
+  .reviews-progress { display: flex; align-items: center; gap: 1rem; color: var(--ink-muted); font-size: .68rem; letter-spacing: .12em; font-variant-numeric: tabular-nums; }
+  .reviews-progress-line { width: clamp(4rem, 12vw, 9rem); height: 1px; background: var(--border); position: relative; overflow: hidden; }
+  .reviews-progress-line span { display: block; width: 10%; height: 1px; background: var(--ink); transition: width .25s ease; }
+  .reviews-arrows { display: flex; gap: .6rem; }
+  .reviews-arrow { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1px solid var(--border); background: transparent; color: var(--ink); cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+  .reviews-arrow:hover { background: var(--ink); color: var(--white); border-color: var(--ink); }
+  .reviews-arrow:disabled { opacity: .3; cursor: default; }
+  .reviews-arrow:disabled:hover { background: transparent; color: var(--ink); border-color: var(--border); }
+  .reviews-arrow svg { width: 1rem; height: 1rem; }
+  @media (max-width: 900px) { .review-card { flex-basis: calc((100% - 1.5rem) / 2); } }
+  @media (max-width: 680px) { #reviews { padding-left: 5vw; padding-right: 5vw; } .review-card { flex-basis: 88%; } .review-card img { aspect-ratio: 1 / 1.28; } .reviews-controls { margin-top: 1rem; } }
 </style>
 
 
@@ -2564,17 +2577,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="reviews" aria-labelledby="reviews-title">
   <div class="section-label fade-up" id="reviews-title">Отзывы клиентов</div>
   <p class="reviews-intro fade-up">Результаты индивидуальной работы. У каждого своя отправная точка, цели и темп изменений.</p>
-  <div class="reviews-grid">
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_01.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_02.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_03.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_04.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_05.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_06.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_07.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_08.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_09.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
-    <figure class="review-card fade-up"><img src="assets/portfolio/transformation_10.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+  <div class="reviews-carousel" aria-label="Галерея результатов клиентов">
+    <div class="reviews-track" id="reviews-track" tabindex="0" aria-label="Фото результатов, прокручиваемая галерея">
+    <figure class="review-card"><img src="assets/portfolio/transformation_01.webp" alt="Результат работы с клиентом: фото до и после" loading="eager" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_02.webp" alt="Результат работы с клиентом: фото до и после" loading="eager" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_03.webp" alt="Результат работы с клиентом: фото до и после" loading="eager" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_04.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_05.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_06.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_07.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_08.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_09.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    <figure class="review-card"><img src="assets/portfolio/transformation_10.webp" alt="Результат работы с клиентом: фото до и после" loading="lazy" decoding="async"><figcaption><span>До</span><span>После</span></figcaption></figure>
+    </div>
+    <div class="reviews-controls">
+      <div class="reviews-progress" aria-live="polite"><span id="reviews-count">01 / 10</span><span class="reviews-progress-line"><span id="reviews-progress-fill"></span></span></div>
+      <div class="reviews-arrows">
+        <button class="reviews-arrow" id="reviews-prev" type="button" aria-label="Предыдущие результаты"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+        <button class="reviews-arrow" id="reviews-next" type="button" aria-label="Следующие результаты"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
   </div>
 </section>
 
