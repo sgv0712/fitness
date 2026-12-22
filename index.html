@@ -2152,6 +2152,13 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
     display: inline;
     margin-left: 0.08em;
   }
+
+/* Center final process card and footer social links */
+footer > .site-socials { display:flex !important; justify-content:center; align-items:center; text-align:center; width:100%; }
+@media (max-width:768px) {
+  #process .process-grid > .case-card:last-child { grid-column:1 / -1; text-align:center; }
+  #process .process-grid > .case-card:last-child p { max-width:none; width:100%; margin-inline:auto; }
+}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://smirnovfit.ru/#webpage","url":"https://smirnovfit.ru/","primaryImageOfPage":{"@type":"ImageObject","url":"https://smirnovfit.ru/german-smirnov-portrait.jpeg","width":640,"height":640}}</script>
