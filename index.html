@@ -2190,6 +2190,29 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://smirnovfit.ru/#webpage","url":"https://smirnovfit.ru/","primaryImageOfPage":{"@type":"ImageObject","url":"https://smirnovfit.ru/german-smirnov-portrait.jpeg","width":640,"height":640}}</script>
+<style id="additional-coaching-formats">
+#tab-individual .split-training{margin-top:.45rem;padding-top:.7rem;border-top:1px solid rgba(255,255,255,.12);min-width:0}
+#tab-individual .split-training summary{display:flex;flex-direction:column;gap:.22rem;cursor:pointer;list-style:none;padding-right:1rem;position:relative;font-family:var(--sans);font-size:.77rem;line-height:1.35;color:rgba(255,255,255,.85)}
+#tab-individual .split-training summary::-webkit-details-marker{display:none}
+#tab-individual .split-training summary::after{content:"+";position:absolute;right:0;top:0;color:rgba(255,255,255,.55)}
+#tab-individual .split-training[open] summary::after{content:"−"}
+#tab-individual .split-training .split-summary-price{font-size:.71rem;color:rgba(255,255,255,.65)}
+#tab-individual .split-training p{font-family:var(--sans);font-size:.73rem;line-height:1.5;color:rgba(255,255,255,.68);margin:.55rem 0 0}
+@media(min-width:1024px){
+#tab-packages .packages-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#tab-packages .packages-grid .package-card{padding:1.75rem clamp(.8rem,1.3vw,1.25rem) 2rem;border-bottom:0}
+}
+@media(min-width:769px) and (max-width:1023px){
+#tab-packages .packages-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
+#tab-packages .packages-grid .package-card:nth-child(2n){border-right:0}
+#tab-packages .packages-grid .package-card:nth-child(-n+2){border-bottom:1px solid var(--border)}
+}
+@media(max-width:768px){
+#tab-packages .packages-grid{grid-template-columns:1fr;grid-template-rows:none}
+#tab-packages .packages-grid .package-card{display:flex;flex-direction:column;grid-row:auto;grid-template-rows:none;border-right:0;border-bottom:1px solid var(--border)}
+#tab-packages .packages-grid .package-card:last-child{border-bottom:0}
+}
+</style>
 </head>
 <body>
 <!-- Yandex.Metrika noscript -->
@@ -2297,7 +2320,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="services">
   <div class="services-intro fade-up">
     <h2>Сопровождение<em style="font-family:var(--serif);font-style:italic;font-weight:300"> и цены</em></h2>
-    <p>Выбери подходящий формат: комплексное сопровождение на 30 или 90 дней, индивидуальные программы для самостоятельной работы или персональные онлайн-тренировки.</p>
+    <p>Выбери подходящий формат: комплексное сопровождение на 30 или 90 дней, сопровождение по питанию, индивидуальные программы для самостоятельной работы, персональные или парные онлайн-тренировки.</p>
   </div>
 
   <div class="services-tabs">
@@ -2359,7 +2382,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </button>
           <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Контроль техники по видеосвязи в реальном времени</li><li><span class="check">✓</span>Коррекция нагрузки</li><li><span class="check">✓</span>Обратная связь сразу</li><li><span class="check">✓</span>Разовая тренировка — 2 000 ₽</li></ul>
           <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid rgba(255,255,255,0.12);">
-            <div style="font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.5rem;color:rgba(255,255,255,0.5);">Занятия онлайн / мес</div>
+            <div style="font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.5rem;color:rgba(255,255,255,0.5);">Персональные занятия / мес</div>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);">
               <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
                 <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">4 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">1×/нед</span></div>
@@ -2379,6 +2402,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
             </div>
           </div>
+          <details class="split-training">
+            <summary><span>Парные онлайн-тренировки</span><span class="split-summary-price">3 000 ₽ / 60 мин</span></summary>
+            <p>Тренируйтесь вдвоём в реальном времени. Нагрузка и техника адаптируются для каждого. Все цены указаны за двоих.</p>
+          <div style="margin-top:0.6rem;">
+            <div style="font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.5rem;color:rgba(255,255,255,0.5);">Пакеты парных занятий / мес</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);">
+              <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+                <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">4 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">1×/нед</span></div>
+                <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">11 700 рублей</div>
+              </div>
+              <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+                <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">8 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">2×/нед</span></div>
+                <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">22 800 рублей</div>
+              </div>
+              <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+                <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">12 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">3×/нед</span></div>
+                <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">33 300 рублей</div>
+              </div>
+              <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+                <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">16 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">4×/нед</span></div>
+                <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">43 200 рублей</div>
+              </div>
+            </div>
+          </div>
+          </details>
         </div>
         <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="service-cta" style="margin-top:0.75rem;color:rgba(255,255,255,0.8);">Записаться →</a>
       </div>
@@ -2416,6 +2464,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="package-price-val"><span class="coaching-price-amount">34 900 ₽</span><span class="coaching-price-period">/ 30 дней</span></div>
         <button class="pkg-toggle pkg-ind-toggle open" aria-expanded="true"><span>Что входит</span><span class="pkg-toggle-icon">+</span></button>
         <ul class="package-includes pkg-ind-body" style="display:flex;"><li><span class="check">✓</span>12 персональных онлайн-тренировок в реальном времени — 3 раза в неделю</li><li><span class="check">✓</span>Сопровождение — 30 дней</li><li><span class="check">✓</span>Индивидуальная программа тренировок</li><li><span class="check">✓</span>Индивидуальный план питания</li><li><span class="check">✓</span>Работа с образом жизни и восстановлением</li><li><span class="check">✓</span>Еженедельная оценка и корректировка</li><li><span class="check">✓</span>Регулярная поддержка в мессенджере</li></ul>
+        <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="service-cta">Записаться →</a>
+      </div>
+      <div class="package-card fade-up delay-3">
+        <div class="package-badge">Nutrition Coaching</div>
+        <div class="package-name">Сопровождение по питанию</div>
+        <div class="package-desc">Выстрой комфортный рацион и постепенно закрепляй пищевые привычки с профессиональной обратной связью.</div>
+        <div class="package-price-val"><span class="coaching-price-amount">4 990 ₽</span><span class="coaching-price-period">/ 30 дней</span></div>
+        <button class="pkg-toggle pkg-ind-toggle open" aria-expanded="true"><span>Что входит</span><span class="pkg-toggle-icon">+</span></button>
+        <ul class="package-includes pkg-ind-body" style="display:flex;"><li><span class="check">✓</span>Индивидуальный план питания</li><li><span class="check">✓</span>Расчёт КБЖУ под цель</li><li><span class="check">✓</span>Ведение пищевого дневника в FatSecret</li><li><span class="check">✓</span>Анализ дневника и динамики один раз в месяц</li><li><span class="check">✓</span>Обратная связь и корректировка плана</li></ul>
         <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="service-cta">Записаться →</a>
       </div>
     </div>
