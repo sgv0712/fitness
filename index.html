@@ -2064,16 +2064,31 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 #process .case-number{font-family:var(--serif);font-size:2rem;}
 #tab-packages .package-card>div:not([class]) div[style*="font-size:0.58rem"]{font-size:.72rem!important;}
 #tab-packages .package-card>div:not([class]) div[style*="font-size:0.65rem"]{font-size:.68rem!important;}
-</style><style>#tab-training .training-grid{grid-template-columns:minmax(0,640px);grid-template-rows:none;align-items:stretch;justify-content:center}#tab-training .package-card{display:flex;flex-direction:column;grid-row:auto;gap:.75rem;min-width:0;align-items:stretch}#tab-training .package-card>div:not([class]){width:100%;box-sizing:border-box}#tab-training .package-card .pkg-toggle{width:100%}#tab-training .package-card>div:not([class]) div[style*="font-size:0.58rem"]{font-size:.72rem!important;}#tab-training .package-card>div:not([class]) div[style*="font-size:0.65rem"]{font-size:.68rem!important;}#tab-training .service-cta{margin-top:auto}@media(max-width:768px){#tab-training .training-grid{grid-template-columns:1fr}}</style>
+</style><style>
+/* Four standalone services: two columns on desktop, one on mobile. */
+#tab-individual .services-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;align-items:stretch}
+#tab-individual .services-grid>.service-card,#tab-individual .services-grid>.package-card{display:flex;flex-direction:column;grid-row:auto;grid-template-rows:none;min-width:0;align-items:stretch;gap:.75rem;padding:1.75rem 1.25rem 2rem;border-right:1px solid var(--border);border-bottom:0}
+#tab-individual .services-grid>:nth-child(2n){border-right:0}
+#tab-individual .services-grid>:nth-child(-n+2){border-bottom:1px solid var(--border)}
+#tab-individual .service-name,#tab-individual .package-name{min-height:0}
+#tab-individual .service-desc,#tab-individual .package-desc{min-height:0}
+#tab-individual .package-card>.package-name{font-size:1.25rem}
+#tab-individual .package-card>div:not([class]){width:100%;box-sizing:border-box}
+#tab-individual .package-card .pkg-toggle{width:100%}
+#tab-individual .package-card>div:not([class]) div[style*="font-size:0.58rem"]{font-size:.72rem!important}
+#tab-individual .package-card>div:not([class]) div[style*="font-size:0.65rem"]{font-size:.68rem!important}
+#tab-individual .services-grid .service-cta{margin-top:auto!important;align-self:flex-start;justify-content:flex-start;text-align:left;padding-top:.75rem}
+@media(max-width:768px){#tab-individual .services-grid{grid-template-columns:1fr}
+#tab-individual .services-grid>.service-card,#tab-individual .services-grid>.package-card{border-right:0;border-bottom:1px solid var(--border)}
+#tab-individual .services-grid>:last-child{border-bottom:0}
+}
+</style>
 
 <style>
-#services .services-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;gap:0;}
+#services .services-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:0;}
 #services .services-tabs .tab-btn{min-width:0;white-space:normal;text-align:center;padding:.75rem .25rem;margin-bottom:-1px;}
 @media(max-width:768px){#services .services-tabs .tab-btn{font-size:.64rem;letter-spacing:.025em;line-height:1.25;min-height:48px;padding:.65rem .1rem;}}
 @media(max-width:360px){#services .services-tabs .tab-btn{font-size:.57rem;letter-spacing:0;}}
-</style>
-<style>
-#tab-training .package-card > .service-cta{align-self:flex-start;justify-self:start;justify-content:flex-start;text-align:left;}
 </style>
 
 <style id="brand-hero-and-button-consistency">
@@ -2274,8 +2289,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="services-tabs">
     <button class="tab-btn active" data-tab="packages">Сопровождение</button>
-    <button class="tab-btn" data-tab="individual">Самостоятельно</button>
-    <button class="tab-btn" data-tab="training">Онлайн-тренировки</button>
+    <button class="tab-btn" data-tab="individual">Отдельные услуги</button>
   </div>
 
   <!-- Individual -->
@@ -2321,8 +2335,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="service-cta">Записаться на консультацию →</a>
       </div>
 
-
-
+      <div class="package-card featured fade-up delay-3">
+        <div class="package-badge">04</div>
+        <div class="package-name">Онлайн-тренировки</div>
+        <div class="package-desc">Тренируйся с персональным тренером из любой точки мира. Встраивай занятия в свой график, не привязываясь к конкретному залу.</div>
+        <div class="package-price-val" style="color:var(--white);">от 7 800 ₽</div>
+        <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false" style="color:rgba(255,255,255,0.4);">
+          <span>Что входит</span><span class="pkg-toggle-icon">+</span>
+        </button>
+        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Контроль техники по видеосвязи в реальном времени</li><li><span class="check">✓</span>Коррекция нагрузки</li><li><span class="check">✓</span>Обратная связь сразу</li><li><span class="check">✓</span>Разовая тренировка — 2 000 ₽</li></ul>
+        <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid rgba(255,255,255,0.12);">
+          <div style="font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.5rem;color:rgba(255,255,255,0.5);">Занятия онлайн / мес</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);">
+            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">4 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">1×/нед</span></div>
+              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">7 800 рублей</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">8 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">2×/нед</span></div>
+              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">15 200 рублей</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">12 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">3×/нед</span></div>
+              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">22 200 рублей</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
+              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">16 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">4×/нед</span></div>
+              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">28 800 рублей</div>
+            </div>
+          </div>
+        </div>
+        <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="service-cta" style="margin-top:0.75rem;color:rgba(255,255,255,0.8);">Записаться на консультацию →</a>
+      </div>
     </div>
 
 
@@ -2378,48 +2422,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     
   </div>
 
-  <div class="tab-panel" id="tab-training">
-    <div class="packages-grid training-grid">
-<div class="package-card featured fade-up delay-1">
-        <div class="package-badge">Онлайн</div>
-        <div class="package-name">Онлайн-тренировки</div>
-        <div class="package-desc">Тренируйся с персональным тренером из любой точки мира. Встраивай занятия в свой график, не привязываясь к конкретному залу.</div>
-        <div class="package-price-val" style="color:var(--white);">от 7 800 ₽</div>
-        <button class="pkg-toggle pkg-ind-toggle" aria-expanded="false" style="color:rgba(255,255,255,0.4);">
-          <span>Что входит</span><span class="pkg-toggle-icon">+</span>
-        </button>
-        <ul class="package-includes pkg-ind-body" style="display:none;"><li><span class="check">✓</span>Контроль техники по видеосвязи в реальном времени</li><li><span class="check">✓</span>Коррекция нагрузки</li><li><span class="check">✓</span>Обратная связь сразу</li><li><span class="check">✓</span>Разовая тренировка — 2 000 ₽</li></ul>
-        <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid rgba(255,255,255,0.12);">
-          <div style="font-family:var(--sans);font-size:0.65rem;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;margin-bottom:0.5rem;color:rgba(255,255,255,0.5);">Занятия онлайн / мес</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);">
-            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
-              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">4 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">1×/нед</span></div>
-              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">7 800 рублей</div>
-            </div>
-            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
-              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">8 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">2×/нед</span></div>
-              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">15 200 рублей</div>
-            </div>
-            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
-              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">12 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">3×/нед</span></div>
-              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">22 200 рублей</div>
-            </div>
-            <div style="background:rgba(255,255,255,0.05);padding:0.4rem 0.6rem;">
-              <div style="font-family:var(--serif);font-size:1rem;font-weight:300;color:white;">16 <span style="font-size:0.6rem;color:rgba(255,255,255,0.4);">4×/нед</span></div>
-              <div style="font-family:var(--sans);font-size:0.58rem;color:rgba(255,255,255,0.45);">28 800 рублей</div>
-            </div>
-          </div>
-        </div>
-        <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener noreferrer" class="service-cta" style="margin-top:0.75rem;color:rgba(255,255,255,0.8);">Записаться на консультацию →</a>
-      </div>
-    </div>
-<div style="margin:1rem 0 0.5rem;text-align:center;">
-      <a href="https://my.7coach.pro/gsmirnovfit" target="_blank" rel="noopener" class="packages-cta" onclick="if (typeof ym === 'function') ym(114915423, 'reachGoal', 'free_consultation_click');">
-        Записаться на бесплатную консультацию
-      </a>
-    </div>
-
-  </div>
 </section>
 <!-- DIFFERENTIATORS -->
 <section id="diff" style="position:relative;overflow:hidden;">
