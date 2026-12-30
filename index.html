@@ -2214,12 +2214,13 @@ main > section:not(#hero) .section-label{margin-bottom:var(--section-label-space
 </style>
 <style id="hero-training-haze">
 @media(min-width:769px){
-  #hero .hero-photo-overlay{background:linear-gradient(to right,var(--bg) 0%,rgba(247,245,242,.52) 24%,rgba(247,245,242,.20) 65%,rgba(247,245,242,.25) 100%);}
+  #hero .hero-photo-overlay{background:linear-gradient(to right,var(--bg) 0%,rgba(247,245,242,.58) 24%,rgba(247,245,242,.28) 65%,rgba(247,245,242,.33) 100%);}
 }
 #hero .hero-video{filter:saturate(.88) contrast(.96);}
 </style>
 <style id="about-training-photo-tone">
-#about .about-photo{filter:saturate(.66) sepia(.07) brightness(.94) contrast(1.02);}
+#about .about-photo,#guarantees .guarantees-photo img{filter:saturate(.66) sepia(.07) brightness(.94) contrast(1.02);}
+@media(min-width:769px){#about .about-photo:first-child{object-position:left center;}}
 </style>
 </head>
 <body>
